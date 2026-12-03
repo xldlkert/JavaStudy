@@ -1,6 +1,6 @@
 package ru.study;
 public class Book {
-    String name;
-    int years;
+    String title;
+    int year;
     int pages;
 }
