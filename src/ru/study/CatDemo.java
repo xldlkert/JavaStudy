@@ -18,10 +18,11 @@ public class CatDemo {
         kotenok.name = "Котенок";
         kotenok.age = 0;
         kotenok.weight = 1.1;
-        System.out.println(barsik.name + ": " + barsik.isAdult());
-        System.out.println(murka.name + ": " + murka.isAdult());
-        System.out.println(ryzhuk.name + ": " + ryzhuk.isAdult());
-        System.out.println(kotenok.name + ": " + kotenok.isAdult());
+        murka.feed();
+        murka.feed();
+        murka.feed();
+        murka.printInfo();
+        barsik.printInfo();
 
     }
 }

@@ -4,8 +4,10 @@ public class Cat {
         String name;
         int age;
         double weight;
-        boolean isAdult() {
-            return age >= 1;
-
+        void feed () {
+            weight = weight + 0.2;
+    }
+    void printInfo () {
+            System.out.println(name + ": " + weight + " кг.");
     }
     }
