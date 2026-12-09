@@ -1,5 +1,7 @@
 package ru.study;
 
+import java.util.Arrays;
+
 public class CatDemo {
     public static void main(String[] args) {
         Cat murka = new Cat("Мурка", 4, 4.5);
@@ -10,15 +12,19 @@ public class CatDemo {
         murka.feed();
         murka.feed();
         murka.feed();
-        pushok.printInfo();
-        murka.printInfo();
-        System.out.println(murka.isAdult());
-        barsik.printInfo();
-        System.out.println(barsik.isAdult());
-        ryzhuk.printInfo();
-        System.out.println(ryzhuk.isAdult());
-        kotenok.printInfo();
-        System.out.println(kotenok.isAdult());
+        Cat[] cats = {murka, barsik, ryzhuk, kotenok, pushok};
+        double max = 0;
+        String heaviestName = null;
+        for (int i = 0; i < cats.length; i++) {
+            cats[i].printInfo();
+            if (max < cats[i].weight) {
+                max = cats[i].weight;
+                heaviestName = cats[i].name;
+            }
+
+        }
+        System.out.println(max + " " + heaviestName);
+
 
     }
 }
