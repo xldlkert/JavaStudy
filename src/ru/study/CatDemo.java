@@ -14,8 +14,8 @@ public class CatDemo {
         ryzhuk.name = "Рыжик";
         ryzhuk.age = 7;
         ryzhuk.weight = 5.1;
-        System.out.println(barsik.name + ", " + barsik.age + " г., " + barsik.weight + " кг");
-        System.out.println(murka.name + ", " + murka.age + " г., " + murka.weight + " кг");
-        System.out.println(ryzhuk.name + ", " + ryzhuk.age + " г., " + ryzhuk.weight + " кг");
+        barsik.printInfo();
+        murka.printInfo();
+        ryzhuk.printInfo();
     }
 }
