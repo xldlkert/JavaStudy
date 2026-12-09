@@ -2,27 +2,21 @@ package ru.study;
 
 public class CatDemo {
     public static void main(String[] args) {
-        Cat barsik = new Cat();
-        barsik.name = "Барсик";
-        barsik.age = 3;
-        barsik.weight = 4.5;
-        Cat murka = new Cat();
-        murka.name = "Мурка";
-        murka.age = 1;
-        murka.weight = 3.2;
-        Cat ryzhuk = new Cat();
-        ryzhuk.name = "Рыжик";
-        ryzhuk.age = 7;
-        ryzhuk.weight = 5.1;
-        Cat kotenok = new Cat();
-        kotenok.name = "Котенок";
-        kotenok.age = 0;
-        kotenok.weight = 1.1;
+        Cat murka = new Cat ("Мурка", 4, 4.5);
+        Cat barsik = new Cat ("Барсик", 3, 3.4);
+        Cat ryzhuk = new Cat ("Рижык", 7, 5.2);
+        Cat kotenok = new Cat ("Котенок", 0, 1.2);
         murka.feed();
         murka.feed();
         murka.feed();
         murka.printInfo();
+        System.out.println(murka.isAdult());
         barsik.printInfo();
+        System.out.println(barsik.isAdult());
+        ryzhuk.printInfo();
+        System.out.println(ryzhuk.isAdult());
+        kotenok.printInfo();
+        System.out.println(kotenok.isAdult());
 
     }
 }
