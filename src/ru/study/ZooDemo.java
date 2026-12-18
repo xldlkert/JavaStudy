@@ -2,7 +2,9 @@ package ru.study;
 
 public class ZooDemo {
     public static void main (String[] args) {
-        Animal dog = new Animal("Шарик" , 3);
-        dog.printInfo();
+        Dog rex = new Dog("Рекс" , 5);
+        rex.printInfo();
+        Parrot kesha = new Parrot("Кеша" , 2);
+        kesha.printInfo();
     }
 }

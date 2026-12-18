@@ -11,3 +11,4 @@ public class Animal {
         System.out.println(name + ", " + age + " г.");
     }
 }
+
