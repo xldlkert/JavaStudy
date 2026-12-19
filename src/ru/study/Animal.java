@@ -14,8 +14,10 @@ public class Animal {
     }
 
     void makeSound() {
-
     }
-
+    @Override
+    public String toString() {
+        return name + ", " + age + " г.";
+    }
 }
 
