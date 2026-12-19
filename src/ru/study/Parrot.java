@@ -2,7 +2,8 @@ package ru.study;
 
 public class Parrot extends Animal {
     int vocabulary;
-    Parrot(String name, int age , int vocabulary) {
+
+    Parrot(String name, int age, int vocabulary) {
         super(name, age);
         this.vocabulary = vocabulary;
     }
@@ -11,5 +12,10 @@ public class Parrot extends Animal {
     void printInfo() {
         super.printInfo();
         System.out.println(" Знает слов: " + vocabulary);
+    }
+    @Override
+    void makeSound() {
+        super.makeSound();
+        System.out.println(name + ": " + "Привет!");
     }
 }
